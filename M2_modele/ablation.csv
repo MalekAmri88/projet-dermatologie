@@ -1,3 +1,8 @@
-essai,description,accuracy,balanced_acc,f1_macro,recall_mel
-baseline_convnext_tiny_andy279,"modele existant andy279/convnext-tiny-ham10000-lesion-disjoint non modifie, evalue sur val",0.8838,0.9338,0.8844,0.8588
-baseline_convnext_tiny_andy279_propre,"meme modele, evalue sur les 471 images de val dont la lesion n'est pas dans le train du modele",0.7983,0.8661,0.7856,0.6923
+essai,description,accuracy,balanced_acc,f1_macro,recall_mel,best_epoch,minutes
+baseline_convnext_tiny_andy279,"modele existant andy279/convnext-tiny-ham10000-lesion-disjoint non modifie, evalue sur val",0.8838,0.9338,0.8844,0.8588,,
+baseline_convnext_tiny_andy279_propre,"meme modele, evalue sur les 471 images de val dont la lesion n'est pas dans le train du modele",0.7983,0.8661,0.7856,0.6923,,
+e1_tete,init=imagenet images=orig phase=head lr=0.001 ep=5 aug=False balanced=False loss=ce poids=False(pow 1.0) (val),0.7866,0.5972,0.6066,0.4647,5.0,1.7
+e2_finetune,init=imagenet images=orig phase=full lr=0.0001 ep=12 aug=False balanced=False loss=ce poids=False(pow 1.0) (val),0.8695,0.7094,0.7227,0.6059,10.0,6.8
+e3_augment,init=imagenet images=orig phase=full lr=0.0001 ep=12 aug=True balanced=False loss=ce poids=False(pow 1.0) (val),0.8577,0.6958,0.7357,0.6647,12.0,6.8
+e4_balanced,init=imagenet images=orig phase=full lr=0.0001 ep=12 aug=True balanced=True loss=ce poids=False(pow 1.0) (val),0.8309,0.744,0.7514,0.7471,10.0,6.8
+e5_m1,init=imagenet images=drcolor phase=full lr=0.0001 ep=12 aug=True balanced=True loss=ce poids=False(pow 1.0) (val),0.8146,0.7109,0.7108,0.6471,11.0,6.4
