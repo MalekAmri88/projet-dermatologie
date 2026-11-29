@@ -1,0 +1,472 @@
+image_id,lesion_id,dx,label,risque,split,age,sex,localization,dx_type
+ISIC_0024321,HAM_0003511,nv,5,bénin,val,35.0,male,lower extremity,follow_up
+ISIC_0024334,HAM_0001472,nv,5,bénin,val,45.0,female,trunk,follow_up
+ISIC_0024350,HAM_0006264,nv,5,bénin,val,35.0,male,lower extremity,follow_up
+ISIC_0024356,HAM_0000689,nv,5,bénin,val,75.0,female,foot,histo
+ISIC_0024360,HAM_0005530,bcc,1,malin,val,50.0,female,chest,histo
+ISIC_0024361,HAM_0005605,nv,5,bénin,val,35.0,male,chest,histo
+ISIC_0024364,HAM_0004535,nv,5,bénin,val,45.0,male,upper extremity,follow_up
+ISIC_0024384,HAM_0001029,nv,5,bénin,val,35.0,male,lower extremity,follow_up
+ISIC_0024390,HAM_0003645,nv,5,bénin,val,65.0,male,upper extremity,follow_up
+ISIC_0024408,HAM_0004768,bkl,2,bénin,val,35.0,female,face,consensus
+ISIC_0024468,HAM_0006301,akiec,0,précancéreux,val,75.0,male,neck,histo
+ISIC_0024473,HAM_0001414,nv,5,bénin,val,50.0,male,lower extremity,follow_up
+ISIC_0024505,HAM_0000364,bkl,2,bénin,val,40.0,female,face,histo
+ISIC_0024512,HAM_0000539,nv,5,bénin,val,45.0,male,lower extremity,follow_up
+ISIC_0024514,HAM_0002201,nv,5,bénin,val,50.0,male,back,histo
+ISIC_0024533,HAM_0003239,nv,5,bénin,val,45.0,male,hand,follow_up
+ISIC_0024591,HAM_0006068,nv,5,bénin,val,35.0,male,back,follow_up
+ISIC_0024596,HAM_0004802,nv,5,bénin,val,45.0,female,back,histo
+ISIC_0024603,HAM_0006141,nv,5,bénin,val,65.0,female,lower extremity,follow_up
+ISIC_0024642,HAM_0000947,nv,5,bénin,val,55.0,female,abdomen,histo
+ISIC_0024690,HAM_0005295,nv,5,bénin,val,40.0,female,back,follow_up
+ISIC_0024705,HAM_0007355,bkl,2,bénin,val,45.0,female,face,confocal
+ISIC_0024737,HAM_0003219,nv,5,bénin,val,50.0,male,lower extremity,follow_up
+ISIC_0024771,HAM_0006301,akiec,0,précancéreux,val,75.0,male,neck,histo
+ISIC_0024783,HAM_0007223,nv,5,bénin,val,35.0,female,abdomen,follow_up
+ISIC_0024796,HAM_0003052,nv,5,bénin,val,60.0,male,lower extremity,follow_up
+ISIC_0024804,HAM_0006733,nv,5,bénin,val,55.0,male,abdomen,follow_up
+ISIC_0024822,HAM_0006131,nv,5,bénin,val,65.0,male,lower extremity,follow_up
+ISIC_0024851,HAM_0007078,bkl,2,bénin,val,85.0,male,back,histo
+ISIC_0024855,HAM_0003627,nv,5,bénin,val,30.0,female,back,histo
+ISIC_0024897,HAM_0003716,bcc,1,malin,val,75.0,female,back,histo
+ISIC_0024917,HAM_0007280,nv,5,bénin,val,35.0,female,trunk,follow_up
+ISIC_0024934,HAM_0002652,nv,5,bénin,val,25.0,male,lower extremity,histo
+ISIC_0025000,HAM_0001643,nv,5,bénin,val,45.0,female,foot,histo
+ISIC_0025063,HAM_0002985,bkl,2,bénin,val,85.0,male,face,histo
+ISIC_0025108,HAM_0007476,nv,5,bénin,val,40.0,female,back,histo
+ISIC_0025150,HAM_0003482,nv,5,bénin,val,35.0,female,abdomen,follow_up
+ISIC_0025151,HAM_0007309,nv,5,bénin,val,30.0,male,abdomen,follow_up
+ISIC_0025166,HAM_0001689,nv,5,bénin,val,0.0,female,upper extremity,consensus
+ISIC_0025194,HAM_0005512,nv,5,bénin,val,35.0,female,abdomen,follow_up
+ISIC_0025303,HAM_0003558,mel,4,malin,val,55.0,male,back,histo
+ISIC_0025306,HAM_0005271,nv,5,bénin,val,45.0,female,back,follow_up
+ISIC_0025319,HAM_0003195,akiec,0,précancéreux,val,80.0,male,chest,histo
+ISIC_0025365,HAM_0000532,nv,5,bénin,val,45.0,female,foot,follow_up
+ISIC_0025367,HAM_0005859,nv,5,bénin,val,35.0,female,trunk,histo
+ISIC_0025397,HAM_0004402,nv,5,bénin,val,45.0,female,upper extremity,follow_up
+ISIC_0025404,HAM_0000251,nv,5,bénin,val,80.0,male,abdomen,follow_up
+ISIC_0025417,HAM_0002577,bcc,1,malin,val,70.0,male,upper extremity,histo
+ISIC_0025442,HAM_0002652,nv,5,bénin,val,25.0,male,lower extremity,histo
+ISIC_0025455,HAM_0002504,nv,5,bénin,val,50.0,male,back,follow_up
+ISIC_0025464,HAM_0006704,nv,5,bénin,val,50.0,male,lower extremity,follow_up
+ISIC_0025465,HAM_0003996,bkl,2,bénin,val,80.0,female,face,confocal
+ISIC_0025499,HAM_0005696,nv,5,bénin,val,30.0,male,back,consensus
+ISIC_0025570,HAM_0003985,nv,5,bénin,val,40.0,male,lower extremity,follow_up
+ISIC_0025571,HAM_0002888,nv,5,bénin,val,50.0,male,trunk,histo
+ISIC_0025628,HAM_0005475,vasc,6,bénin,val,80.0,male,abdomen,consensus
+ISIC_0025638,HAM_0007003,nv,5,bénin,val,20.0,female,lower extremity,histo
+ISIC_0025643,HAM_0000156,nv,5,bénin,val,45.0,female,abdomen,follow_up
+ISIC_0025697,HAM_0003459,nv,5,bénin,val,50.0,male,upper extremity,follow_up
+ISIC_0025702,HAM_0006347,nv,5,bénin,val,80.0,female,lower extremity,histo
+ISIC_0025705,HAM_0004961,nv,5,bénin,val,55.0,female,back,follow_up
+ISIC_0025709,HAM_0003102,mel,4,malin,val,65.0,male,face,histo
+ISIC_0025732,HAM_0001976,mel,4,malin,val,85.0,male,upper extremity,histo
+ISIC_0025755,HAM_0003095,mel,4,malin,val,60.0,female,back,histo
+ISIC_0025770,HAM_0004913,nv,5,bénin,val,45.0,female,lower extremity,follow_up
+ISIC_0025813,HAM_0001915,nv,5,bénin,val,50.0,male,trunk,follow_up
+ISIC_0025832,HAM_0003172,mel,4,malin,val,65.0,male,back,histo
+ISIC_0025852,HAM_0001403,nv,5,bénin,val,50.0,male,abdomen,follow_up
+ISIC_0025862,HAM_0003515,nv,5,bénin,val,55.0,female,lower extremity,follow_up
+ISIC_0025876,HAM_0002957,bkl,2,bénin,val,70.0,male,back,histo
+ISIC_0025902,HAM_0005966,nv,5,bénin,val,80.0,male,back,histo
+ISIC_0025904,HAM_0006908,mel,4,malin,val,70.0,male,back,histo
+ISIC_0025915,HAM_0001601,bkl,2,bénin,val,75.0,male,upper extremity,histo
+ISIC_0025930,HAM_0000154,nv,5,bénin,val,35.0,female,trunk,follow_up
+ISIC_0025945,HAM_0003833,nv,5,bénin,val,75.0,female,lower extremity,histo
+ISIC_0025959,HAM_0000947,nv,5,bénin,val,55.0,female,abdomen,histo
+ISIC_0025980,HAM_0005529,df,3,bénin,val,55.0,female,lower extremity,consensus
+ISIC_0026023,HAM_0000815,nv,5,bénin,val,30.0,female,hand,histo
+ISIC_0026105,HAM_0003172,mel,4,malin,val,65.0,male,back,histo
+ISIC_0026138,HAM_0005027,akiec,0,précancéreux,val,85.0,female,back,histo
+ISIC_0026153,HAM_0002957,bkl,2,bénin,val,70.0,male,back,histo
+ISIC_0026181,HAM_0001560,nv,5,bénin,val,35.0,female,back,follow_up
+ISIC_0026250,HAM_0003955,nv,5,bénin,val,45.0,female,trunk,follow_up
+ISIC_0026267,HAM_0007325,nv,5,bénin,val,55.0,male,trunk,follow_up
+ISIC_0026278,HAM_0001081,nv,5,bénin,val,50.0,male,trunk,follow_up
+ISIC_0026282,HAM_0005309,bcc,1,malin,val,50.0,male,upper extremity,histo
+ISIC_0026287,HAM_0002412,nv,5,bénin,val,35.0,male,lower extremity,follow_up
+ISIC_0026305,HAM_0002216,nv,5,bénin,val,60.0,male,back,histo
+ISIC_0026309,HAM_0002285,nv,5,bénin,val,75.0,male,lower extremity,follow_up
+ISIC_0026319,HAM_0003195,akiec,0,précancéreux,val,80.0,male,chest,histo
+ISIC_0026323,HAM_0006104,nv,5,bénin,val,30.0,male,back,histo
+ISIC_0026325,HAM_0002442,nv,5,bénin,val,50.0,male,trunk,follow_up
+ISIC_0026330,HAM_0001803,nv,5,bénin,val,70.0,male,back,histo
+ISIC_0026341,HAM_0002176,nv,5,bénin,val,40.0,male,upper extremity,histo
+ISIC_0026363,HAM_0006745,nv,5,bénin,val,35.0,male,back,follow_up
+ISIC_0026367,HAM_0007311,nv,5,bénin,val,45.0,male,face,histo
+ISIC_0026375,HAM_0004041,nv,5,bénin,val,50.0,female,foot,follow_up
+ISIC_0026416,HAM_0003979,bkl,2,bénin,val,45.0,female,trunk,consensus
+ISIC_0026497,HAM_0003627,nv,5,bénin,val,30.0,female,back,histo
+ISIC_0026551,HAM_0004802,nv,5,bénin,val,45.0,female,back,histo
+ISIC_0026584,HAM_0000459,nv,5,bénin,val,75.0,male,upper extremity,histo
+ISIC_0026586,HAM_0001976,mel,4,malin,val,85.0,male,upper extremity,histo
+ISIC_0026588,HAM_0003821,nv,5,bénin,val,60.0,male,back,histo
+ISIC_0026632,HAM_0004150,nv,5,bénin,val,45.0,female,upper extremity,follow_up
+ISIC_0026644,HAM_0004259,bkl,2,bénin,val,60.0,female,neck,histo
+ISIC_0026645,HAM_0003136,akiec,0,précancéreux,val,65.0,male,back,histo
+ISIC_0026738,HAM_0006137,mel,4,malin,val,85.0,female,face,histo
+ISIC_0026768,HAM_0002514,nv,5,bénin,val,55.0,male,lower extremity,follow_up
+ISIC_0026784,HAM_0002668,nv,5,bénin,val,30.0,male,back,histo
+ISIC_0026803,HAM_0007355,bkl,2,bénin,val,45.0,female,face,confocal
+ISIC_0026809,HAM_0000267,nv,5,bénin,val,80.0,male,lower extremity,histo
+ISIC_0026841,HAM_0003833,nv,5,bénin,val,75.0,female,lower extremity,histo
+ISIC_0026897,HAM_0002772,mel,4,malin,val,75.0,male,back,histo
+ISIC_0026906,HAM_0005782,nv,5,bénin,val,55.0,female,abdomen,follow_up
+ISIC_0026918,HAM_0006573,nv,5,bénin,val,50.0,male,trunk,follow_up
+ISIC_0026920,HAM_0001806,nv,5,bénin,val,50.0,female,abdomen,follow_up
+ISIC_0026937,HAM_0002267,nv,5,bénin,val,45.0,female,lower extremity,follow_up
+ISIC_0026969,HAM_0005148,nv,5,bénin,val,35.0,female,back,follow_up
+ISIC_0026989,HAM_0003558,mel,4,malin,val,55.0,male,back,histo
+ISIC_0027009,HAM_0003594,nv,5,bénin,val,70.0,female,lower extremity,follow_up
+ISIC_0027040,HAM_0004924,nv,5,bénin,val,,female,trunk,histo
+ISIC_0027141,HAM_0000024,df,3,bénin,val,45.0,female,lower extremity,consensus
+ISIC_0027146,HAM_0007009,bcc,1,malin,val,50.0,male,back,histo
+ISIC_0027157,HAM_0002756,nv,5,bénin,val,30.0,male,lower extremity,follow_up
+ISIC_0027173,HAM_0005472,nv,5,bénin,val,45.0,female,lower extremity,follow_up
+ISIC_0027205,HAM_0005706,nv,5,bénin,val,40.0,female,lower extremity,follow_up
+ISIC_0027208,HAM_0001715,nv,5,bénin,val,30.0,female,lower extremity,histo
+ISIC_0027211,HAM_0006262,nv,5,bénin,val,75.0,female,back,consensus
+ISIC_0027217,HAM_0003842,nv,5,bénin,val,55.0,female,abdomen,follow_up
+ISIC_0027224,HAM_0002668,nv,5,bénin,val,30.0,male,back,histo
+ISIC_0027260,HAM_0002391,mel,4,malin,val,70.0,male,upper extremity,histo
+ISIC_0027275,HAM_0002280,bkl,2,bénin,val,50.0,male,abdomen,consensus
+ISIC_0027313,HAM_0001108,nv,5,bénin,val,75.0,male,lower extremity,follow_up
+ISIC_0027354,HAM_0007359,bkl,2,bénin,val,55.0,female,chest,histo
+ISIC_0027438,HAM_0006808,nv,5,bénin,val,65.0,male,lower extremity,follow_up
+ISIC_0027444,HAM_0006347,nv,5,bénin,val,80.0,female,lower extremity,histo
+ISIC_0027446,HAM_0002968,nv,5,bénin,val,40.0,male,back,follow_up
+ISIC_0027460,HAM_0000137,nv,5,bénin,val,50.0,male,upper extremity,follow_up
+ISIC_0027498,HAM_0007014,nv,5,bénin,val,45.0,female,abdomen,histo
+ISIC_0027509,HAM_0001725,bkl,2,bénin,val,60.0,female,face,histo
+ISIC_0027558,HAM_0000144,nv,5,bénin,val,40.0,male,back,consensus
+ISIC_0027559,HAM_0004768,bkl,2,bénin,val,35.0,female,face,consensus
+ISIC_0027562,HAM_0007622,akiec,0,précancéreux,val,60.0,female,face,histo
+ISIC_0027600,HAM_0001959,nv,5,bénin,val,45.0,female,lower extremity,follow_up
+ISIC_0027604,HAM_0002391,mel,4,malin,val,70.0,male,upper extremity,histo
+ISIC_0027605,HAM_0005266,nv,5,bénin,val,60.0,male,lower extremity,follow_up
+ISIC_0027628,HAM_0004002,nv,5,bénin,val,55.0,male,foot,follow_up
+ISIC_0027658,HAM_0000222,nv,5,bénin,val,10.0,female,lower extremity,histo
+ISIC_0027665,HAM_0001860,vasc,6,bénin,val,50.0,male,abdomen,consensus
+ISIC_0027676,HAM_0004115,nv,5,bénin,val,50.0,female,lower extremity,follow_up
+ISIC_0027691,HAM_0001482,nv,5,bénin,val,45.0,female,trunk,follow_up
+ISIC_0027697,HAM_0002176,nv,5,bénin,val,40.0,male,upper extremity,histo
+ISIC_0027726,HAM_0003342,nv,5,bénin,val,60.0,male,upper extremity,follow_up
+ISIC_0027744,HAM_0005309,bcc,1,malin,val,50.0,male,upper extremity,histo
+ISIC_0027750,HAM_0000461,nv,5,bénin,val,30.0,female,abdomen,follow_up
+ISIC_0027798,HAM_0007014,nv,5,bénin,val,45.0,female,abdomen,histo
+ISIC_0027832,HAM_0003509,mel,4,malin,val,75.0,male,lower extremity,histo
+ISIC_0027857,HAM_0000714,nv,5,bénin,val,55.0,female,back,follow_up
+ISIC_0027875,HAM_0001429,bkl,2,bénin,val,80.0,male,abdomen,consensus
+ISIC_0027894,HAM_0002236,nv,5,bénin,val,45.0,female,abdomen,follow_up
+ISIC_0027931,HAM_0001220,nv,5,bénin,val,60.0,female,chest,histo
+ISIC_0027993,HAM_0004659,nv,5,bénin,val,60.0,female,abdomen,follow_up
+ISIC_0027997,HAM_0004008,nv,5,bénin,val,70.0,female,back,histo
+ISIC_0028013,HAM_0007363,nv,5,bénin,val,55.0,male,trunk,follow_up
+ISIC_0028014,HAM_0005696,nv,5,bénin,val,30.0,male,back,consensus
+ISIC_0028035,HAM_0002577,bcc,1,malin,val,70.0,male,upper extremity,histo
+ISIC_0028104,HAM_0002424,bkl,2,bénin,val,65.0,male,back,histo
+ISIC_0028141,HAM_0007014,nv,5,bénin,val,45.0,female,abdomen,histo
+ISIC_0028157,HAM_0004865,nv,5,bénin,val,75.0,female,lower extremity,follow_up
+ISIC_0028161,HAM_0005150,nv,5,bénin,val,45.0,female,lower extremity,follow_up
+ISIC_0028167,HAM_0007456,nv,5,bénin,val,65.0,female,lower extremity,histo
+ISIC_0028179,HAM_0007049,nv,5,bénin,val,55.0,male,lower extremity,histo
+ISIC_0028182,HAM_0000426,nv,5,bénin,val,50.0,male,trunk,follow_up
+ISIC_0028208,HAM_0002398,nv,5,bénin,val,70.0,female,foot,follow_up
+ISIC_0028216,HAM_0007049,nv,5,bénin,val,55.0,male,lower extremity,histo
+ISIC_0028261,HAM_0005429,nv,5,bénin,val,60.0,female,upper extremity,histo
+ISIC_0028307,HAM_0000689,nv,5,bénin,val,75.0,female,foot,histo
+ISIC_0028313,HAM_0004166,nv,5,bénin,val,45.0,male,back,follow_up
+ISIC_0028347,HAM_0001991,bkl,2,bénin,val,80.0,male,upper extremity,consensus
+ISIC_0028359,HAM_0001842,nv,5,bénin,val,45.0,female,upper extremity,follow_up
+ISIC_0028395,HAM_0006001,nv,5,bénin,val,45.0,female,trunk,follow_up
+ISIC_0028404,HAM_0000881,bkl,2,bénin,val,80.0,male,lower extremity,histo
+ISIC_0028420,HAM_0005079,nv,5,bénin,val,80.0,male,back,histo
+ISIC_0028433,HAM_0004990,nv,5,bénin,val,40.0,male,trunk,follow_up
+ISIC_0028454,HAM_0002216,nv,5,bénin,val,60.0,male,back,histo
+ISIC_0028496,HAM_0003830,bkl,2,bénin,val,65.0,male,upper extremity,histo
+ISIC_0028507,HAM_0003340,nv,5,bénin,val,70.0,female,back,histo
+ISIC_0028595,HAM_0003237,nv,5,bénin,val,65.0,male,lower extremity,follow_up
+ISIC_0028645,HAM_0000275,nv,5,bénin,val,75.0,male,trunk,histo
+ISIC_0028658,HAM_0004703,nv,5,bénin,val,10.0,male,abdomen,consensus
+ISIC_0028678,HAM_0000222,nv,5,bénin,val,10.0,female,lower extremity,histo
+ISIC_0028686,HAM_0005329,nv,5,bénin,val,45.0,female,chest,histo
+ISIC_0028697,HAM_0001585,nv,5,bénin,val,80.0,male,lower extremity,follow_up
+ISIC_0028707,HAM_0000920,bkl,2,bénin,val,60.0,male,upper extremity,histo
+ISIC_0028718,HAM_0006380,mel,4,malin,val,35.0,female,upper extremity,histo
+ISIC_0028759,HAM_0006185,nv,5,bénin,val,25.0,male,trunk,histo
+ISIC_0028824,HAM_0003053,nv,5,bénin,val,50.0,female,trunk,follow_up
+ISIC_0028825,HAM_0001517,nv,5,bénin,val,30.0,female,back,histo
+ISIC_0028863,HAM_0005651,nv,5,bénin,val,45.0,male,back,histo
+ISIC_0028891,HAM_0006600,nv,5,bénin,val,25.0,female,lower extremity,consensus
+ISIC_0028893,HAM_0007556,nv,5,bénin,val,35.0,male,back,follow_up
+ISIC_0028896,HAM_0005659,nv,5,bénin,val,35.0,male,lower extremity,follow_up
+ISIC_0028921,HAM_0000507,nv,5,bénin,val,75.0,male,abdomen,follow_up
+ISIC_0028933,HAM_0001572,nv,5,bénin,val,35.0,male,lower extremity,follow_up
+ISIC_0028938,HAM_0001689,nv,5,bénin,val,0.0,female,upper extremity,consensus
+ISIC_0028945,HAM_0002370,nv,5,bénin,val,65.0,male,back,histo
+ISIC_0028952,HAM_0006065,bkl,2,bénin,val,40.0,female,lower extremity,histo
+ISIC_0028976,HAM_0003100,nv,5,bénin,val,70.0,female,trunk,follow_up
+ISIC_0028977,HAM_0006159,bkl,2,bénin,val,50.0,female,upper extremity,consensus
+ISIC_0028987,HAM_0006409,nv,5,bénin,val,60.0,female,upper extremity,histo
+ISIC_0029010,HAM_0003293,bkl,2,bénin,val,55.0,male,back,histo
+ISIC_0029079,HAM_0002888,nv,5,bénin,val,50.0,male,trunk,histo
+ISIC_0029092,HAM_0004427,mel,4,malin,val,65.0,female,upper extremity,histo
+ISIC_0029111,HAM_0003964,nv,5,bénin,val,45.0,female,back,follow_up
+ISIC_0029112,HAM_0003883,nv,5,bénin,val,25.0,female,lower extremity,follow_up
+ISIC_0029124,HAM_0001626,nv,5,bénin,val,50.0,male,foot,follow_up
+ISIC_0029150,HAM_0005908,nv,5,bénin,val,50.0,female,trunk,follow_up
+ISIC_0029165,HAM_0004666,nv,5,bénin,val,55.0,male,upper extremity,follow_up
+ISIC_0029194,HAM_0002484,nv,5,bénin,val,30.0,male,upper extremity,histo
+ISIC_0029262,HAM_0004353,nv,5,bénin,val,55.0,female,face,follow_up
+ISIC_0029264,HAM_0001691,nv,5,bénin,val,75.0,male,lower extremity,follow_up
+ISIC_0029267,HAM_0000975,nv,5,bénin,val,40.0,female,trunk,follow_up
+ISIC_0029282,HAM_0001059,nv,5,bénin,val,55.0,male,trunk,follow_up
+ISIC_0029296,HAM_0007476,nv,5,bénin,val,40.0,female,back,histo
+ISIC_0029311,HAM_0002592,bkl,2,bénin,val,60.0,female,lower extremity,histo
+ISIC_0029363,HAM_0005400,mel,4,malin,val,80.0,male,back,histo
+ISIC_0029382,HAM_0000275,nv,5,bénin,val,75.0,male,trunk,histo
+ISIC_0029387,HAM_0000711,nv,5,bénin,val,80.0,male,abdomen,follow_up
+ISIC_0029401,HAM_0001009,nv,5,bénin,val,35.0,male,foot,consensus
+ISIC_0029404,HAM_0002692,vasc,6,bénin,val,10.0,male,trunk,histo
+ISIC_0029410,HAM_0004286,nv,5,bénin,val,60.0,male,abdomen,follow_up
+ISIC_0029434,HAM_0002391,mel,4,malin,val,70.0,male,upper extremity,histo
+ISIC_0029437,HAM_0005235,nv,5,bénin,val,55.0,male,back,follow_up
+ISIC_0029452,HAM_0005429,nv,5,bénin,val,60.0,female,upper extremity,histo
+ISIC_0029504,HAM_0001715,nv,5,bénin,val,30.0,female,lower extremity,histo
+ISIC_0029510,HAM_0001364,nv,5,bénin,val,45.0,male,back,follow_up
+ISIC_0029530,HAM_0000267,nv,5,bénin,val,80.0,male,lower extremity,histo
+ISIC_0029631,HAM_0003170,nv,5,bénin,val,50.0,male,trunk,follow_up
+ISIC_0029636,HAM_0001220,nv,5,bénin,val,60.0,female,chest,histo
+ISIC_0029675,HAM_0001314,nv,5,bénin,val,60.0,male,upper extremity,follow_up
+ISIC_0029710,HAM_0002068,nv,5,bénin,val,45.0,female,back,follow_up
+ISIC_0029720,HAM_0000230,nv,5,bénin,val,50.0,female,lower extremity,histo
+ISIC_0029733,HAM_0005750,nv,5,bénin,val,70.0,male,upper extremity,histo
+ISIC_0029736,HAM_0003088,nv,5,bénin,val,35.0,male,back,histo
+ISIC_0029766,HAM_0004023,nv,5,bénin,val,40.0,female,lower extremity,follow_up
+ISIC_0029773,HAM_0003340,nv,5,bénin,val,70.0,female,back,histo
+ISIC_0029817,HAM_0003572,nv,5,bénin,val,25.0,female,back,follow_up
+ISIC_0029822,HAM_0006332,nv,5,bénin,val,35.0,female,abdomen,follow_up
+ISIC_0029846,HAM_0002484,nv,5,bénin,val,30.0,male,upper extremity,histo
+ISIC_0029899,HAM_0005530,bcc,1,malin,val,50.0,female,chest,histo
+ISIC_0029901,HAM_0006022,nv,5,bénin,val,35.0,male,lower extremity,follow_up
+ISIC_0029915,HAM_0006002,akiec,0,précancéreux,val,50.0,female,face,histo
+ISIC_0029924,HAM_0003010,bkl,2,bénin,val,55.0,female,face,consensus
+ISIC_0029942,HAM_0003211,nv,5,bénin,val,45.0,female,lower extremity,follow_up
+ISIC_0029978,HAM_0006040,nv,5,bénin,val,40.0,female,chest,histo
+ISIC_0029992,HAM_0002735,nv,5,bénin,val,50.0,male,trunk,follow_up
+ISIC_0030001,HAM_0001658,nv,5,bénin,val,75.0,male,abdomen,follow_up
+ISIC_0030004,HAM_0007482,nv,5,bénin,val,65.0,male,trunk,follow_up
+ISIC_0030005,HAM_0003021,bkl,2,bénin,val,75.0,female,face,histo
+ISIC_0030040,HAM_0003543,nv,5,bénin,val,45.0,female,lower extremity,follow_up
+ISIC_0030051,HAM_0003581,nv,5,bénin,val,40.0,male,trunk,follow_up
+ISIC_0030075,HAM_0003563,nv,5,bénin,val,40.0,female,abdomen,follow_up
+ISIC_0030093,HAM_0000275,nv,5,bénin,val,75.0,male,trunk,histo
+ISIC_0030101,HAM_0004712,nv,5,bénin,val,55.0,female,lower extremity,follow_up
+ISIC_0030115,HAM_0003822,nv,5,bénin,val,60.0,male,back,histo
+ISIC_0030121,HAM_0003088,nv,5,bénin,val,35.0,male,back,histo
+ISIC_0030124,HAM_0004807,bkl,2,bénin,val,65.0,male,back,histo
+ISIC_0030126,HAM_0005651,nv,5,bénin,val,45.0,male,back,histo
+ISIC_0030129,HAM_0003558,mel,4,malin,val,55.0,male,back,histo
+ISIC_0030201,HAM_0005638,nv,5,bénin,val,50.0,female,lower extremity,follow_up
+ISIC_0030237,HAM_0003210,nv,5,bénin,val,45.0,female,upper extremity,follow_up
+ISIC_0030240,HAM_0003392,bkl,2,bénin,val,70.0,male,scalp,histo
+ISIC_0030246,HAM_0003149,mel,4,malin,val,60.0,male,upper extremity,histo
+ISIC_0030275,HAM_0002692,vasc,6,bénin,val,10.0,male,trunk,histo
+ISIC_0030276,HAM_0004075,bkl,2,bénin,val,60.0,male,face,histo
+ISIC_0030288,HAM_0003626,nv,5,bénin,val,55.0,male,trunk,follow_up
+ISIC_0030322,HAM_0005279,nv,5,bénin,val,45.0,female,lower extremity,follow_up
+ISIC_0030372,HAM_0000881,bkl,2,bénin,val,80.0,male,lower extremity,histo
+ISIC_0030383,HAM_0003996,bkl,2,bénin,val,80.0,female,face,confocal
+ISIC_0030401,HAM_0002370,nv,5,bénin,val,65.0,male,back,histo
+ISIC_0030418,HAM_0005283,nv,5,bénin,val,40.0,female,abdomen,follow_up
+ISIC_0030461,HAM_0004252,nv,5,bénin,val,55.0,male,lower extremity,follow_up
+ISIC_0030502,HAM_0002991,nv,5,bénin,val,45.0,female,lower extremity,follow_up
+ISIC_0030528,HAM_0000512,bcc,1,malin,val,45.0,female,face,histo
+ISIC_0030529,HAM_0001459,nv,5,bénin,val,45.0,male,lower extremity,follow_up
+ISIC_0030533,HAM_0003664,bkl,2,bénin,val,75.0,female,abdomen,histo
+ISIC_0030569,HAM_0003924,nv,5,bénin,val,80.0,male,trunk,follow_up
+ISIC_0030578,HAM_0002789,nv,5,bénin,val,50.0,male,back,follow_up
+ISIC_0030593,HAM_0002685,nv,5,bénin,val,30.0,male,chest,histo
+ISIC_0030620,HAM_0006409,nv,5,bénin,val,60.0,female,upper extremity,histo
+ISIC_0030625,HAM_0007342,nv,5,bénin,val,35.0,male,back,histo
+ISIC_0030638,HAM_0005976,nv,5,bénin,val,65.0,male,abdomen,follow_up
+ISIC_0030639,HAM_0000815,nv,5,bénin,val,30.0,female,hand,histo
+ISIC_0030640,HAM_0007311,nv,5,bénin,val,45.0,male,face,histo
+ISIC_0030657,HAM_0005639,nv,5,bénin,val,45.0,female,trunk,follow_up
+ISIC_0030663,HAM_0006104,nv,5,bénin,val,30.0,male,back,histo
+ISIC_0030669,HAM_0007244,nv,5,bénin,val,40.0,male,abdomen,follow_up
+ISIC_0030704,HAM_0005966,nv,5,bénin,val,80.0,male,back,histo
+ISIC_0030705,HAM_0004141,bkl,2,bénin,val,50.0,female,back,histo
+ISIC_0030732,HAM_0006366,nv,5,bénin,val,65.0,female,upper extremity,histo
+ISIC_0030744,HAM_0000847,bkl,2,bénin,val,85.0,female,lower extremity,histo
+ISIC_0030747,HAM_0006380,mel,4,malin,val,35.0,female,upper extremity,histo
+ISIC_0030769,HAM_0000131,nv,5,bénin,val,35.0,male,abdomen,follow_up
+ISIC_0030790,HAM_0001730,nv,5,bénin,val,65.0,female,back,histo
+ISIC_0030829,HAM_0005859,nv,5,bénin,val,35.0,female,trunk,histo
+ISIC_0030837,HAM_0007531,nv,5,bénin,val,45.0,male,abdomen,follow_up
+ISIC_0030846,HAM_0006242,nv,5,bénin,val,45.0,female,trunk,follow_up
+ISIC_0030856,HAM_0001730,nv,5,bénin,val,65.0,female,back,histo
+ISIC_0030865,HAM_0007012,nv,5,bénin,val,50.0,male,abdomen,follow_up
+ISIC_0030900,HAM_0006262,nv,5,bénin,val,75.0,female,back,consensus
+ISIC_0030923,HAM_0005750,nv,5,bénin,val,70.0,male,upper extremity,histo
+ISIC_0030926,HAM_0003021,bkl,2,bénin,val,75.0,female,face,histo
+ISIC_0030949,HAM_0001271,nv,5,bénin,val,50.0,male,trunk,follow_up
+ISIC_0030950,HAM_0006160,mel,4,malin,val,70.0,female,hand,histo
+ISIC_0030966,HAM_0004802,nv,5,bénin,val,45.0,female,back,histo
+ISIC_0030974,HAM_0005292,nv,5,bénin,val,45.0,female,lower extremity,follow_up
+ISIC_0031003,HAM_0001578,nv,5,bénin,val,40.0,female,trunk,follow_up
+ISIC_0031015,HAM_0007518,nv,5,bénin,val,60.0,male,back,histo
+ISIC_0031029,HAM_0001601,bkl,2,bénin,val,75.0,male,upper extremity,histo
+ISIC_0031047,HAM_0002594,nv,5,bénin,val,45.0,female,upper extremity,follow_up
+ISIC_0031058,HAM_0003180,nv,5,bénin,val,40.0,male,upper extremity,follow_up
+ISIC_0031072,HAM_0003878,nv,5,bénin,val,30.0,female,foot,follow_up
+ISIC_0031127,HAM_0000144,nv,5,bénin,val,40.0,male,back,consensus
+ISIC_0031149,HAM_0003833,nv,5,bénin,val,75.0,female,lower extremity,histo
+ISIC_0031151,HAM_0003438,nv,5,bénin,val,45.0,female,trunk,follow_up
+ISIC_0031215,HAM_0005885,vasc,6,bénin,val,75.0,male,trunk,consensus
+ISIC_0031326,HAM_0007207,bkl,2,bénin,val,65.0,male,back,histo
+ISIC_0031351,HAM_0006274,bcc,1,malin,val,75.0,male,chest,histo
+ISIC_0031353,HAM_0000168,nv,5,bénin,val,55.0,male,neck,histo
+ISIC_0031417,HAM_0006380,mel,4,malin,val,35.0,female,upper extremity,histo
+ISIC_0031468,HAM_0003021,bkl,2,bénin,val,75.0,female,face,histo
+ISIC_0031483,HAM_0002298,nv,5,bénin,val,25.0,male,lower extremity,histo
+ISIC_0031539,HAM_0005302,bcc,1,malin,val,75.0,male,back,histo
+ISIC_0031567,HAM_0001803,nv,5,bénin,val,70.0,male,back,histo
+ISIC_0031584,HAM_0004341,bkl,2,bénin,val,70.0,female,scalp,histo
+ISIC_0031635,HAM_0000434,nv,5,bénin,val,45.0,female,trunk,follow_up
+ISIC_0031676,HAM_0007553,nv,5,bénin,val,40.0,male,back,histo
+ISIC_0031739,HAM_0001748,nv,5,bénin,val,40.0,male,trunk,follow_up
+ISIC_0031742,HAM_0001803,nv,5,bénin,val,70.0,male,back,histo
+ISIC_0031759,HAM_0003925,vasc,6,bénin,val,80.0,male,back,histo
+ISIC_0031778,HAM_0003509,mel,4,malin,val,75.0,male,lower extremity,histo
+ISIC_0031823,HAM_0006301,akiec,0,précancéreux,val,75.0,male,neck,histo
+ISIC_0031856,HAM_0007197,nv,5,bénin,val,50.0,female,genital,follow_up
+ISIC_0031899,HAM_0002437,nv,5,bénin,val,55.0,female,lower extremity,follow_up
+ISIC_0031900,HAM_0001113,mel,4,malin,val,55.0,male,back,histo
+ISIC_0031908,HAM_0002772,mel,4,malin,val,75.0,male,back,histo
+ISIC_0031929,HAM_0001499,akiec,0,précancéreux,val,65.0,male,lower extremity,histo
+ISIC_0031950,HAM_0005158,vasc,6,bénin,val,40.0,male,lower extremity,histo
+ISIC_0031962,HAM_0001092,nv,5,bénin,val,50.0,male,lower extremity,follow_up
+ISIC_0031967,HAM_0004341,bkl,2,bénin,val,70.0,female,scalp,histo
+ISIC_0031973,HAM_0000378,nv,5,bénin,val,5.0,male,face,consensus
+ISIC_0031982,HAM_0002345,nv,5,bénin,val,35.0,male,upper extremity,histo
+ISIC_0031992,HAM_0006431,nv,5,bénin,val,65.0,male,lower extremity,follow_up
+ISIC_0031999,HAM_0003531,mel,4,malin,val,40.0,male,face,histo
+ISIC_0032000,HAM_0004688,nv,5,bénin,val,60.0,male,upper extremity,follow_up
+ISIC_0032018,HAM_0006600,nv,5,bénin,val,25.0,female,lower extremity,consensus
+ISIC_0032048,HAM_0000742,nv,5,bénin,val,55.0,male,trunk,follow_up
+ISIC_0032079,HAM_0005555,mel,4,malin,val,60.0,female,chest,histo
+ISIC_0032100,HAM_0000101,nv,5,bénin,val,75.0,female,abdomen,follow_up
+ISIC_0032101,HAM_0004978,nv,5,bénin,val,35.0,female,lower extremity,follow_up
+ISIC_0032150,HAM_0000230,nv,5,bénin,val,50.0,female,lower extremity,histo
+ISIC_0032151,HAM_0007553,nv,5,bénin,val,40.0,male,back,histo
+ISIC_0032283,HAM_0003021,bkl,2,bénin,val,75.0,female,face,histo
+ISIC_0032294,HAM_0007448,nv,5,bénin,val,50.0,male,trunk,histo
+ISIC_0032309,HAM_0006185,nv,5,bénin,val,25.0,male,trunk,histo
+ISIC_0032310,HAM_0007014,nv,5,bénin,val,45.0,female,abdomen,histo
+ISIC_0032329,HAM_0005027,akiec,0,précancéreux,val,85.0,female,back,histo
+ISIC_0032352,HAM_0004244,nv,5,bénin,val,60.0,female,lower extremity,follow_up
+ISIC_0032361,HAM_0001690,nv,5,bénin,val,50.0,female,abdomen,follow_up
+ISIC_0032362,HAM_0007127,nv,5,bénin,val,35.0,female,chest,histo
+ISIC_0032363,HAM_0007003,nv,5,bénin,val,20.0,female,lower extremity,histo
+ISIC_0032368,HAM_0001715,nv,5,bénin,val,30.0,female,lower extremity,histo
+ISIC_0032384,HAM_0007009,bcc,1,malin,val,50.0,male,back,histo
+ISIC_0032388,HAM_0000378,nv,5,bénin,val,5.0,male,face,consensus
+ISIC_0032389,HAM_0003102,mel,4,malin,val,65.0,male,face,histo
+ISIC_0032398,HAM_0002555,nv,5,bénin,val,55.0,male,trunk,follow_up
+ISIC_0032419,HAM_0004879,nv,5,bénin,val,45.0,female,trunk,follow_up
+ISIC_0032438,HAM_0007485,nv,5,bénin,val,45.0,female,lower extremity,follow_up
+ISIC_0032450,HAM_0006908,mel,4,malin,val,70.0,male,back,histo
+ISIC_0032453,HAM_0000132,nv,5,bénin,val,70.0,male,abdomen,follow_up
+ISIC_0032475,HAM_0007448,nv,5,bénin,val,50.0,male,trunk,histo
+ISIC_0032478,HAM_0003254,nv,5,bénin,val,40.0,female,back,histo
+ISIC_0032485,HAM_0003443,nv,5,bénin,val,35.0,female,abdomen,follow_up
+ISIC_0032489,HAM_0001327,nv,5,bénin,val,45.0,male,abdomen,histo
+ISIC_0032511,HAM_0003620,mel,4,malin,val,70.0,male,scalp,histo
+ISIC_0032522,HAM_0005303,mel,4,malin,val,70.0,male,scalp,histo
+ISIC_0032533,HAM_0003602,mel,4,malin,val,30.0,female,upper extremity,histo
+ISIC_0032666,HAM_0002574,nv,5,bénin,val,55.0,male,chest,histo
+ISIC_0032669,HAM_0007259,nv,5,bénin,val,45.0,male,foot,histo
+ISIC_0032676,HAM_0002641,nv,5,bénin,val,40.0,female,back,histo
+ISIC_0032692,HAM_0000940,vasc,6,bénin,val,35.0,female,lower extremity,histo
+ISIC_0032697,HAM_0002027,nv,5,bénin,val,70.0,male,trunk,consensus
+ISIC_0032702,HAM_0004814,nv,5,bénin,val,65.0,male,lower extremity,histo
+ISIC_0032707,HAM_0007124,nv,5,bénin,val,55.0,male,back,histo
+ISIC_0032729,HAM_0004716,nv,5,bénin,val,40.0,female,upper extremity,histo
+ISIC_0032731,HAM_0007552,nv,5,bénin,val,70.0,male,chest,histo
+ISIC_0032765,HAM_0003254,nv,5,bénin,val,40.0,female,back,histo
+ISIC_0032782,HAM_0005303,mel,4,malin,val,70.0,male,scalp,histo
+ISIC_0032808,HAM_0007335,bcc,1,malin,val,60.0,male,upper extremity,histo
+ISIC_0032811,HAM_0002574,nv,5,bénin,val,55.0,male,chest,histo
+ISIC_0032817,HAM_0006372,nv,5,bénin,val,35.0,male,back,histo
+ISIC_0032820,HAM_0006372,nv,5,bénin,val,35.0,male,back,histo
+ISIC_0032896,HAM_0004063,nv,5,bénin,val,15.0,female,hand,histo
+ISIC_0032915,HAM_0001524,mel,4,malin,val,75.0,male,lower extremity,histo
+ISIC_0032949,HAM_0006085,bkl,2,bénin,val,85.0,female,face,histo
+ISIC_0032950,HAM_0001097,nv,5,bénin,val,50.0,female,chest,histo
+ISIC_0032981,HAM_0004949,mel,4,malin,val,55.0,male,back,histo
+ISIC_0032989,HAM_0005135,nv,5,bénin,val,15.0,male,back,histo
+ISIC_0032999,HAM_0007259,nv,5,bénin,val,45.0,male,foot,histo
+ISIC_0033004,HAM_0003602,mel,4,malin,val,30.0,female,upper extremity,histo
+ISIC_0033016,HAM_0005135,nv,5,bénin,val,15.0,male,back,histo
+ISIC_0033076,HAM_0004716,nv,5,bénin,val,40.0,female,upper extremity,histo
+ISIC_0033107,HAM_0004814,nv,5,bénin,val,65.0,male,lower extremity,histo
+ISIC_0033124,HAM_0002372,bkl,2,bénin,val,65.0,male,neck,histo
+ISIC_0033127,HAM_0006085,bkl,2,bénin,val,85.0,female,face,histo
+ISIC_0033157,HAM_0002574,nv,5,bénin,val,55.0,male,chest,histo
+ISIC_0033176,HAM_0001490,nv,5,bénin,val,30.0,male,back,consensus
+ISIC_0033201,HAM_0006663,bkl,2,bénin,val,85.0,female,lower extremity,histo
+ISIC_0033220,HAM_0006372,nv,5,bénin,val,35.0,male,back,histo
+ISIC_0033226,HAM_0000799,mel,4,malin,val,65.0,male,upper extremity,histo
+ISIC_0033236,HAM_0007259,nv,5,bénin,val,45.0,male,foot,histo
+ISIC_0033240,HAM_0005303,mel,4,malin,val,70.0,male,scalp,histo
+ISIC_0033282,HAM_0004716,nv,5,bénin,val,40.0,female,upper extremity,histo
+ISIC_0033322,HAM_0006085,bkl,2,bénin,val,85.0,female,face,histo
+ISIC_0033325,HAM_0005777,mel,4,malin,val,60.0,male,chest,histo
+ISIC_0033378,HAM_0007625,bkl,2,bénin,val,75.0,male,lower extremity,histo
+ISIC_0033393,HAM_0002617,mel,4,malin,val,60.0,male,upper extremity,histo
+ISIC_0033453,HAM_0004458,bkl,2,bénin,val,80.0,male,back,histo
+ISIC_0033482,HAM_0006663,bkl,2,bénin,val,85.0,female,lower extremity,histo
+ISIC_0033507,HAM_0006281,bkl,2,bénin,val,75.0,male,lower extremity,histo
+ISIC_0033556,HAM_0004199,nv,5,bénin,val,40.0,female,unknown,consensus
+ISIC_0033586,HAM_0000799,mel,4,malin,val,65.0,male,upper extremity,histo
+ISIC_0033608,HAM_0000940,vasc,6,bénin,val,35.0,female,lower extremity,histo
+ISIC_0033611,HAM_0000799,mel,4,malin,val,65.0,male,upper extremity,histo
+ISIC_0033618,HAM_0005135,nv,5,bénin,val,15.0,male,back,histo
+ISIC_0033621,HAM_0001889,nv,5,bénin,val,35.0,female,trunk,histo
+ISIC_0033667,HAM_0004814,nv,5,bénin,val,65.0,male,lower extremity,histo
+ISIC_0033736,HAM_0007625,bkl,2,bénin,val,75.0,male,lower extremity,histo
+ISIC_0033737,HAM_0004303,nv,5,bénin,val,60.0,female,upper extremity,histo
+ISIC_0033747,HAM_0001243,bcc,1,malin,val,30.0,female,back,histo
+ISIC_0033791,HAM_0006281,bkl,2,bénin,val,75.0,male,lower extremity,histo
+ISIC_0033814,HAM_0002086,mel,4,malin,val,70.0,male,face,histo
+ISIC_0033820,HAM_0002086,mel,4,malin,val,70.0,male,face,histo
+ISIC_0033825,HAM_0007552,nv,5,bénin,val,70.0,male,chest,histo
+ISIC_0033853,HAM_0004458,bkl,2,bénin,val,80.0,male,back,histo
+ISIC_0033857,HAM_0007552,nv,5,bénin,val,70.0,male,chest,histo
+ISIC_0033883,HAM_0004949,mel,4,malin,val,55.0,male,back,histo
+ISIC_0033932,HAM_0004303,nv,5,bénin,val,60.0,female,upper extremity,histo
+ISIC_0033957,HAM_0002617,mel,4,malin,val,60.0,male,upper extremity,histo
+ISIC_0033966,HAM_0001673,nv,5,bénin,val,15.0,female,lower extremity,histo
+ISIC_0033969,HAM_0000940,vasc,6,bénin,val,35.0,female,lower extremity,histo
+ISIC_0033980,HAM_0003602,mel,4,malin,val,30.0,female,upper extremity,histo
+ISIC_0033986,HAM_0003602,mel,4,malin,val,30.0,female,upper extremity,histo
+ISIC_0034031,HAM_0002372,bkl,2,bénin,val,65.0,male,neck,histo
+ISIC_0034073,HAM_0001889,nv,5,bénin,val,35.0,female,trunk,histo
+ISIC_0034077,HAM_0002641,nv,5,bénin,val,40.0,female,back,histo
+ISIC_0034093,HAM_0003220,bcc,1,malin,val,80.0,female,face,histo
+ISIC_0034111,HAM_0002641,nv,5,bénin,val,40.0,female,back,histo
+ISIC_0034116,HAM_0001889,nv,5,bénin,val,35.0,female,trunk,histo
+ISIC_0034126,HAM_0004458,bkl,2,bénin,val,80.0,male,back,histo
+ISIC_0034145,HAM_0004949,mel,4,malin,val,55.0,male,back,histo
+ISIC_0034156,HAM_0001097,nv,5,bénin,val,50.0,female,chest,histo
+ISIC_0034161,HAM_0001243,bcc,1,malin,val,30.0,female,back,histo
+ISIC_0034166,HAM_0004063,nv,5,bénin,val,15.0,female,hand,histo
+ISIC_0034172,HAM_0002617,mel,4,malin,val,60.0,male,upper extremity,histo
+ISIC_0034208,HAM_0005777,mel,4,malin,val,60.0,male,chest,histo
+ISIC_0034257,HAM_0005905,nv,5,bénin,val,50.0,male,back,histo
+ISIC_0034285,HAM_0001673,nv,5,bénin,val,15.0,female,lower extremity,histo
+ISIC_0034299,HAM_0007335,bcc,1,malin,val,60.0,male,upper extremity,histo
+ISIC_0034303,HAM_0002372,bkl,2,bénin,val,65.0,male,neck,histo
+ISIC_0034311,HAM_0007124,nv,5,bénin,val,55.0,male,back,histo
