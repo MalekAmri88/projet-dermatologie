@@ -1,0 +1,25 @@
+{
+  "classes_ordre_officiel": [
+    "akiec",
+    "bcc",
+    "bkl",
+    "df",
+    "mel",
+    "nv",
+    "vasc"
+  ],
+  "metriques_val": {
+    "accuracy": 0.8303,
+    "balanced_acc": 0.7683,
+    "f1_macro": 0.7588,
+    "recall_mel": 0.7588
+  },
+  "essais": [
+    "e4_balanced",
+    "e9_resnet50"
+  ],
+  "meilleure_epoque": null,
+  "args": {
+    "note": "ensemble"
+  }
+}

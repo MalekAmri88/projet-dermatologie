@@ -91,11 +91,11 @@ def poids_classes(y_train, n_classes=7, puissance=1.0):
 
 
 # ----------------------------------------------------------------------------- modèle
-def creer_modele(init, device):
+def creer_modele(init, device, arch=None):
     """init = 'imagenet' : modèle pré-entraîné sur ImageNet, nouvelle tête de 7 classes (ordre officiel).
        init = 'andy279'  : le modèle existant HAM10000, tête remise dans l'ordre officiel."""
     if init == "imagenet":
-        model = timm.create_model(ARCH, pretrained=True, num_classes=7)
+        model = timm.create_model(arch or ARCH, pretrained=True, num_classes=7)
     elif init == "andy279":
         from huggingface_hub import hf_hub_download
         labels = json.load(open(hf_hub_download(REPO_ANDY, "label_map.json")))
@@ -150,9 +150,12 @@ def metriques(y, pred, noms):
 
 # ----------------------------------------------------------------------------- tableau d'ablation
 def decrire_essai(a):
-    """Phrase qui résume les réglages d'un essai (a = dictionnaire des arguments)."""
-    return (f"init={a['init']} images={a['images']} phase={a['phase']} lr={a['lr']} ep={a['epochs']} "
-            f"aug={a['augment']} balanced={a['balanced']} loss={a['loss']} poids={a['poids']}(pow {a['wpow']}) (val)")
+    """Phrase qui résume les réglages d'un essai (a = dictionnaire des arguments).
+    Fonctionne aussi pour les anciens essais, qui n'avaient pas arch / size / robust_aug."""
+    arch = (a.get("arch") or ARCH).split(".")[0]
+    return (f"init={a['init']} arch={arch} size={a.get('size') or 224} images={a['images']} phase={a['phase']} "
+            f"lr={a['lr']} ep={a['epochs']} aug={a['augment']} robust_aug={a.get('robust_aug', False)} "
+            f"balanced={a['balanced']} loss={a['loss']} poids={a['poids']}(pow {a['wpow']}) (val)")
 
 
 def ajouter_ligne_ablation(chemin, ligne):
@@ -209,3 +212,27 @@ def ic_bootstrap(y, pred, noms, n=1000, seed=0):
         recs.append(((pp == i_mel) & m).sum() / max(m.sum(), 1))
     ic = lambda v: [round(float(np.percentile(v, 2.5)), 4), round(float(np.percentile(v, 97.5)), 4)]
     return {"f1_macro": ic(f1s), "recall_mel": ic(recs)}
+
+
+# ----------------------------------------------------------------------------- augmentations « robustes »
+def ajouter_degradations(tf_aug, p=0.3):
+    """Ajoute aux augmentations de M1 des dégradations réalistes (flou, bruit, compression JPEG), AVANT la
+    normalisation : le modèle apprend à rester fiable sur des images de moins bonne qualité."""
+    import albumentations as A
+
+    def essayer(*constructeurs):           # les noms des paramètres changent selon la version d'albumentations
+        derniere = None
+        for c in constructeurs:
+            try:
+                return c()
+            except Exception as e:
+                derniere = e
+        raise derniere
+
+    flou = A.OneOf([A.GaussianBlur(blur_limit=(3, 9)), A.MotionBlur(blur_limit=(3, 9))], p=p)
+    bruit = essayer(lambda: A.GaussNoise(std_range=(0.02, 0.10), p=p),
+                    lambda: A.GaussNoise(var_limit=(10.0, 80.0), p=p))
+    jpeg = essayer(lambda: A.ImageCompression(quality_range=(30, 90), p=p),
+                   lambda: A.ImageCompression(quality_lower=30, quality_upper=90, p=p))
+    *avant, normalisation = tf_aug.transforms
+    return A.Compose(list(avant) + [flou, bruit, jpeg, normalisation])

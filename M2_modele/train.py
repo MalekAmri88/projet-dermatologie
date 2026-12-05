@@ -27,7 +27,7 @@ import torch.nn as nn
 import torch.nn.functional as F
 
 from common import (charger_donnees, creer_modele, poids_classes, predire, metriques,
-                    set_seed, choisir_appareil, masque_propre, DOSSIERS, decrire_essai, ajouter_ligne_ablation)
+                    set_seed, choisir_appareil, masque_propre, DOSSIERS, decrire_essai, ajouter_ligne_ablation, ajouter_degradations)
 from ham_dataset import HAMDataset, get_transforms     # module livré par M1 (même dossier)
 
 cv2.setNumThreads(1)                                    # un seul fil OpenCV par worker
@@ -53,6 +53,9 @@ def lire_arguments():
                    help="orig | dr | drcolor (voir preprocess.py), ou un chemin de dossier")
     p.add_argument("--init", default="imagenet", choices=["imagenet", "andy279"],
                    help="modèle de départ : imagenet (sans fuite) ou andy279 (a déjà vu ~70 %% de nos lésions)")
+    p.add_argument("--arch", default=None, help="architecture timm (défaut : convnext_tiny), ex. resnet50")
+    p.add_argument("--size", type=int, default=0, help="résolution d'entrée (défaut : 224), ex. 288 ou 384")
+    p.add_argument("--robust-aug", action="store_true", help="ajoute flou, bruit et compression JPEG aux augmentations")
     p.add_argument("--phase", default="full", choices=["head", "full"], help="head = dernière couche seulement")
     p.add_argument("--epochs", type=int, default=10, help="0 = on évalue seulement le modèle de départ")
     p.add_argument("--lr", type=float, default=1e-4)
@@ -92,9 +95,13 @@ def main():
         val = val.sample(min(max(a.limit // 2, 64), len(val)), random_state=a.seed).reset_index(drop=True)
     print(f"train : {len(train)} images | val : {len(val)} images")
 
-    model, data_cfg = creer_modele(a.init, device)
-    taille = data_cfg["input_size"][-1]
+    model, data_cfg = creer_modele(a.init, device, a.arch)
+    taille = a.size or data_cfg["input_size"][-1]
+    if a.robust_aug:
+        a.augment = True
     tf_aug, tf_eval = get_transforms(taille)                   # transformations de M1
+    if a.robust_aug:
+        tf_aug = ajouter_degradations(tf_aug)
     train_ds = HAMDataset(train, img_dir, tf_aug if a.augment else tf_eval)
     val_ds = HAMDataset(val, img_dir, tf_eval)
 
@@ -203,7 +210,7 @@ def main():
         print(f"(hors fuite : {propre.sum()} images) F1 macro {mp['f1_macro']} | recall mel {mp['recall_mel']}")
 
     # meta.json : tout ce dont M3 aura besoin pour reproduire le même traitement à l'identique
-    json.dump({"args": vars(a), "classes_ordre_officiel": noms, "input_size": list(data_cfg["input_size"]),
+    json.dump({"args": vars(a), "classes_ordre_officiel": noms, "input_size": [3, taille, taille],
                "pretraitement_images": a.images,
                "transformation_eval": f"albumentations : Resize({taille},{taille}) puis Normalize(moyenne/ecart-type ImageNet) "
                                       f"= ham_dataset.get_transforms (M1)",

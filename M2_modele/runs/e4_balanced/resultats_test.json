@@ -1,0 +1,48 @@
+{
+  "essai": "e4_balanced",
+  "seuil_mel": 0.1,
+  "n_test": 1481,
+  "n_mel_test": 165,
+  "test_sans_seuil": {
+    "accuracy": 0.8467,
+    "balanced_acc": 0.7877,
+    "f1_macro": 0.7728,
+    "recall_mel": 0.7091
+  },
+  "test_avec_seuil": {
+    "accuracy": 0.8305,
+    "balanced_acc": 0.7873,
+    "f1_macro": 0.7653,
+    "recall_mel": 0.8242
+  },
+  "intervalle_confiance_95": {
+    "f1_macro": [
+      0.7244,
+      0.7999
+    ],
+    "recall_mel": [
+      0.7647,
+      0.8795
+    ]
+  },
+  "validation": {
+    "accuracy": 0.8309,
+    "balanced_acc": 0.744,
+    "f1_macro": 0.7514,
+    "recall_mel": 0.7471
+  },
+  "date": "2026-11-29 23:25",
+  "baseline_andy279_test": {
+    "accuracy": 0.8271,
+    "balanced_acc": 0.8309,
+    "f1_macro": 0.8006,
+    "recall_mel": 0.8848
+  },
+  "baseline_andy279_test_hors_fuite": {
+    "n_images": 446,
+    "accuracy": 0.7803,
+    "balanced_acc": 0.6976,
+    "f1_macro": 0.69,
+    "recall_mel": 0.8235
+  }
+}

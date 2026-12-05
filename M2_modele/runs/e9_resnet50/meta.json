@@ -1,0 +1,49 @@
+{
+  "args": {
+    "essai": "e9_resnet50",
+    "images": "orig",
+    "init": "imagenet",
+    "arch": "resnet50",
+    "size": 0,
+    "robust_aug": false,
+    "phase": "full",
+    "epochs": 12,
+    "lr": 0.0001,
+    "head_mult": 10.0,
+    "wd": 0.05,
+    "batch": 32,
+    "augment": true,
+    "balanced": true,
+    "loss": "ce",
+    "gamma": 2.0,
+    "poids": false,
+    "wpow": 1.0,
+    "patience": 4,
+    "workers": 4,
+    "seed": 42,
+    "limit": 0
+  },
+  "classes_ordre_officiel": [
+    "akiec",
+    "bcc",
+    "bkl",
+    "df",
+    "mel",
+    "nv",
+    "vasc"
+  ],
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "pretraitement_images": "orig",
+  "transformation_eval": "albumentations : Resize(224,224) puis Normalize(moyenne/ecart-type ImageNet) = ham_dataset.get_transforms (M1)",
+  "meilleure_epoque": 7,
+  "metriques_val": {
+    "accuracy": 0.6828,
+    "balanced_acc": 0.6976,
+    "f1_macro": 0.6006,
+    "recall_mel": 0.6882
+  }
+}
