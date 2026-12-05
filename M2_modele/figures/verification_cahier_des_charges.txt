@@ -1,0 +1,10 @@
+VÉRIFICATION DU CAHIER DES CHARGES (modèle final sur le test, 1 seule utilisation)
+
+[NON] Accuracy >= 0.88                : 0.831
+[NON] Recall mel >= 0.85              : 0.824  (IC 95 % [0.7647, 0.8795])
+[NON] Recall des malins >= 0.90        : 0.831 au niveau du risque (IC 95 % [0.78, 0.878]) ; 0.805 si la classe exacte doit être trouvée ; classes malignes = ['bcc', 'mel'], 236 images
+[OK ] Taille <= 250 Mo                 : 111.4 Mo
+[OK ] Inférence CPU <= 3 s (modèle seul) : 0.06 s
+
+Remarque : si un seuil n'est pas atteint, on le dit tel quel dans la discussion (avec l'intervalle de confiance)
+et on explique pourquoi. Le test est déjà utilisé : on ne modifie plus le modèle ni le seuil.

@@ -1,0 +1,20 @@
+{
+  "seuil_mel": 0.08,
+  "cible_recall_mel": 0.85,
+  "cible_atteinte_en_validation": true,
+  "validation_avec_seuil": {
+    "seuil": 0.08,
+    "accuracy": 0.7369,
+    "balanced_acc": 0.6494,
+    "f1_macro": 0.6533,
+    "recall_mel": 0.8529,
+    "precision_mel": 0.3486,
+    "mel_predits": 416
+  },
+  "validation_sans_seuil": {
+    "accuracy": 0.7983,
+    "balanced_acc": 0.6782,
+    "f1_macro": 0.684,
+    "recall_mel": 0.6824
+  }
+}

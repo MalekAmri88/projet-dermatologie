@@ -1,0 +1,2 @@
+epoque,perte_train,perte_val,accuracy,balanced_acc,f1_macro,recall_mel,secondes
+1,1.6947,1.6938,0.7,0.1667,0.1176,0.0,8

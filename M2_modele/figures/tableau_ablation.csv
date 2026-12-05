@@ -1,0 +1,15 @@
+Changement,F1 macro,Balanced acc.,Recall mel,Accuracy
+Baseline : modèle andy279 non modifié (fuite possible),0.8844,0.9338,0.8588,0.8838
+"Baseline andy279, images hors fuite seulement",0.7856,0.8661,0.6923,0.7983
+"E1 : ImageNet, dernière couche seule",0.6066,0.5972,0.4647,0.7866
+E2 : fine-tuning complet,0.7227,0.7094,0.6059,0.8695
+E3 : E2 + augmentations (M1),0.7357,0.6958,0.6647,0.8577
+E4 : E3 + rééquilibrage des classes (M1),0.7514,0.744,0.7471,0.8309
+"E5 : E4 + prétraitement M1 (poils, couleurs)",0.7108,0.7109,0.6471,0.8146
+E10 : E4 + flou/bruit/JPEG à l'entraînement,0.684,0.6782,0.6824,0.7983
+E6 : E4 + résolution 288,0.734,0.7429,0.7529,0.8505
+E9 : E4 avec ResNet50,0.6006,0.6976,0.6882,0.6828
+E7 : E3 + perte pondérée,0.7428,0.7381,0.6471,0.8518
+E8 : E3 + Focal Loss,0.737,0.7035,0.6176,0.8525
+tta_e4_balanced,0.7591,0.7563,0.7471,0.842
+ens_e4_balanced_e9_resnet50,0.7588,0.7683,0.7588,0.8303

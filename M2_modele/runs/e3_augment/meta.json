@@ -1,0 +1,46 @@
+{
+  "args": {
+    "essai": "e3_augment",
+    "images": "orig",
+    "init": "imagenet",
+    "phase": "full",
+    "epochs": 12,
+    "lr": 0.0001,
+    "head_mult": 10.0,
+    "wd": 0.05,
+    "batch": 32,
+    "augment": true,
+    "balanced": false,
+    "loss": "ce",
+    "gamma": 2.0,
+    "poids": false,
+    "wpow": 1.0,
+    "patience": 4,
+    "workers": 4,
+    "seed": 42,
+    "limit": 0
+  },
+  "classes_ordre_officiel": [
+    "akiec",
+    "bcc",
+    "bkl",
+    "df",
+    "mel",
+    "nv",
+    "vasc"
+  ],
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "pretraitement_images": "orig",
+  "transformation_eval": "albumentations : Resize(224,224) puis Normalize(moyenne/ecart-type ImageNet) = ham_dataset.get_transforms (M1)",
+  "meilleure_epoque": 12,
+  "metriques_val": {
+    "accuracy": 0.8577,
+    "balanced_acc": 0.6958,
+    "f1_macro": 0.7357,
+    "recall_mel": 0.6647
+  }
+}
