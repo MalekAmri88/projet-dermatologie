@@ -1,0 +1,18 @@
+# environnement et caches
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# modèles et exports : trop lourds, à partager par le Drive (le dépôt est public)
+*.pth
+*.pt
+export.zip
+export/
+
+# données et résultats générés
+*.zip
+test_images/
+exemples_gradcam/
+galerie_gradcam.png
+gradcam_scores.json
