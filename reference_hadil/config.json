@@ -1,0 +1,76 @@
+{
+  "architecture": "convnext_tiny.fb_in22k_ft_in1k",
+  "num_classes": 7,
+  "fichier_poids": "modele_final.pth",
+  "classes_ordre_officiel": [
+    "akiec",
+    "bcc",
+    "bkl",
+    "df",
+    "mel",
+    "nv",
+    "vasc"
+  ],
+  "ordre_des_sorties": "la sortie numéro j du modèle = classe officielle j (aucune permutation à faire)",
+  "pretraitement_images": "orig",
+  "pretraitement_remarque": "'orig' = aucune étape de nettoyage : l'API envoie l'image telle quelle au modèle",
+  "lecture_image": "RGB (cv2.imread donne du BGR : convertir avec cv2.cvtColor)",
+  "redimensionnement": "cv2.resize en 224x224 (carré, sans recadrage), interpolation INTER_LINEAR",
+  "normalisation": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "formule": "(pixel/255 - mean) / std, canal par canal"
+  },
+  "input_size": [
+    3,
+    224,
+    224
+  ],
+  "seuil_mel": 0.1,
+  "regle_decision": "si proba(mel) >= seuil_mel -> réponse 'mel' ; sinon classe de plus grande probabilité",
+  "metriques_test": {
+    "avec_seuil": {
+      "accuracy": 0.8305,
+      "balanced_acc": 0.7873,
+      "f1_macro": 0.7653,
+      "recall_mel": 0.8242
+    },
+    "sans_seuil": {
+      "accuracy": 0.8467,
+      "balanced_acc": 0.7877,
+      "f1_macro": 0.7728,
+      "recall_mel": 0.7091
+    },
+    "intervalle_confiance_95": {
+      "f1_macro": [
+        0.7244,
+        0.7999
+      ],
+      "recall_mel": [
+        0.7647,
+        0.8795
+      ]
+    }
+  },
+  "metriques_validation": {
+    "accuracy": 0.8309,
+    "balanced_acc": 0.744,
+    "f1_macro": 0.7514,
+    "recall_mel": 0.7471
+  },
+  "taille_fichier_mo": 111.4,
+  "temps_cpu_secondes": {
+    "modele": 0.064,
+    "pretraitement": 0.0
+  },
+  "gradcam_couche_suggeree": "model.stages[-1]",
+  "avertissement": "Outil pédagogique : ne constitue pas un dispositif médical ni un diagnostic."
+}

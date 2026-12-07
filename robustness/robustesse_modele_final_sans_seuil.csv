@@ -1,0 +1,9 @@
+condition,accuracy,balanced_accuracy,f1_macro,recall_mel,perte_f1
+normale,0.832,0.744,0.753,0.741,0.0
+flou,0.787,0.519,0.571,0.312,0.182
+sombre,0.828,0.69,0.717,0.671,0.035
+trop clair,0.804,0.715,0.68,0.406,0.072
+bruit,0.78,0.497,0.544,0.524,0.208
+JPEG fort,0.725,0.478,0.496,0.347,0.257
+poils,0.798,0.544,0.597,0.512,0.156
+poils + ma suppression,0.798,0.665,0.673,0.671,0.08

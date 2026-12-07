@@ -1,18 +1,33 @@
-# environnement et caches
+# Environnement Python et caches
 .venv/
+venv/
 __pycache__/
 .pytest_cache/
-*.pyc
+*.py[cod]
+.ipynb_checkpoints/
 
-# modèles et exports : trop lourds, à partager par le Drive (le dépôt est public)
+# Secrets et configuration locale
+.env
+.env.*
+!.env.example
+
+# Poids des modèles
 *.pth
 *.pt
-export.zip
-export/
 
-# données et résultats générés
+# Archives et exports
 *.zip
+export/
+*.log
+
+# Données et datasets
+images/
+masques/
 test_images/
-exemples_gradcam/
-galerie_gradcam.png
-gradcam_scores.json
+
+# Fichiers temporaires
+.DS_Store
+Thumbs.db
+
+# Livraison autonome destinée au partage
+LIVRAISON_M3/

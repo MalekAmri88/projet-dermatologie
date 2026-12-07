@@ -200,3 +200,43 @@ def test_quality_warning_in_api_and_pdf():
     assert "jpeg_compressed" in [w["code"] for w in r["quality_warnings"]]
     pdf = client.post("/report", files={"file": ("a.jpg", jpeg_bytes(textured(), 10), "image/jpeg")})
     assert pdf.status_code == 200 and pdf.content[:5] == b"%PDF-"
+
+
+# ---------- Évaluation Grad-CAM au format de M1 (gradcam_eval) ----------
+def make_eval_dir(tmp_path, n=3):
+    import numpy as np
+    d = tmp_path / "gradcam_eval"; (d / "images").mkdir(parents=True); (d / "masques").mkdir()
+    for i in range(n):
+        textured(i).save(d / "images" / f"ISIC_{i:07d}.jpg", quality=92)
+        m = np.zeros((450, 600), "uint8"); m[100:300, 150:400] = 255
+        Image.fromarray(m).save(d / "masques" / f"ISIC_{i:07d}.png")
+    return d
+
+
+def test_m1_hot_in_lesion():
+    import numpy as np
+    from evaluation.gradcam_eval import hot_in_lesion, load_pair
+    cam = np.zeros((224, 224), "float32"); cam[60:120, 60:120] = 1.0
+    mask = np.zeros((224, 224), "uint8"); mask[40:140, 40:140] = 1
+    assert hot_in_lesion(cam, mask) == 1.0
+    assert hot_in_lesion(cam, 1 - mask) == 0.0
+    assert hot_in_lesion(np.zeros((224, 224)), mask) == 0.0
+
+
+def test_eval_scripts_with_m1_layout(tmp_path, monkeypatch, capsys):
+    import json, torch, main
+    from model_loader import Classifier, _build
+    cfg = json.loads((Path(main.BASE) / "model_config.json").read_text(encoding="utf-8"))
+    cfg["weights"] = str(tmp_path / "m.pth")
+    torch.save(_build(cfg["arch"], 7).state_dict(), cfg["weights"])
+    monkeypatch.setattr(main, "CLF", Classifier(cfg, [c["code"] for c in main.CLASSES]))
+    d = make_eval_dir(tmp_path)
+    import sys
+    from tools import eval_gradcam, gradcam_examples
+    monkeypatch.setattr(sys, "argv", ["x", "--eval-dir", str(d), "--out", str(tmp_path / "s.json")])
+    eval_gradcam.main()
+    res = json.loads((tmp_path / "s.json").read_text())
+    assert res["summary"]["n"] == 3 and 0 <= res["summary"]["hot_in_lesion_moyen"] <= 1
+    monkeypatch.setattr(sys, "argv", ["x", "--eval-dir", str(d), "--n", "2", "--out", str(tmp_path / "ex")])
+    gradcam_examples.main()
+    assert len(list((tmp_path / "ex").glob("*_gradcam.png"))) == 2

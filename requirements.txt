@@ -8,6 +8,6 @@ torch
 torchvision
 timm
 grad-cam
-reportlab
 httpx
 pytest
+reportlab

@@ -1,0 +1,8 @@
+degradation,parametres
+flou,"flou gaussien, sigma = 5 pixels"
+sombre,"luminosité multipliée par 0,5"
+trop clair,"correction gamma 0,6 : 255 × (x/255)^0,6"
+bruit,"bruit gaussien, écart-type 20 (sur 0-255)"
+JPEG fort,"compression JPEG, qualité 10"
+poils,"15 à 30 traits sombres aléatoires, épaisseur 1 à 3 px"
+poils + ma suppression,"poils ajoutés puis supprimés par mon DullRazor amélioré (black-hat 17, seuil 20, segments 25 px × 12 orientations, composantes ≥ 70 px, inpainting Telea rayon 5)"
