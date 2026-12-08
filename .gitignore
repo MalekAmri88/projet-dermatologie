@@ -1,36 +1,18 @@
-# Environnement Python et caches
 .venv/
-venv/
 __pycache__/
 .pytest_cache/
-*.py[cod]
-.ipynb_checkpoints/
-
-# Secrets et configuration locale
-.env
-.env.*
-!.env.example
-
-# Poids des modèles
+*.pyc
 *.pth
 *.pt
-
-# Archives et exports
-*.zip
+export.zip
 export/
-*.log
-
-# Données et datasets
+*.zip
+!data/*.zip
+test_images/
+exemples_gradcam/
+galerie_gradcam.png
+gradcam_scores.json
+gradcam_eval/
 images/
 masques/
-test_images/
-
-# Fichiers temporaires
-.DS_Store
-Thumbs.db
-
-# Livraison autonome destinée au partage
-LIVRAISON_M3/
-
-gradcam_eval/
-!data/*.zip
+.env
