@@ -31,3 +31,6 @@ Thumbs.db
 
 # Livraison autonome destinée au partage
 LIVRAISON_M3/
+
+gradcam_eval/
+!data/*.zip
