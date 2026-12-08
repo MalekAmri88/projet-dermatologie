@@ -215,7 +215,7 @@ def make_eval_dir(tmp_path, n=3):
 
 def test_m1_hot_in_lesion():
     import numpy as np
-    from evaluation.gradcam_eval import hot_in_lesion, load_pair
+    from tools.gradcam_eval import hot_in_lesion, load_pair
     cam = np.zeros((224, 224), "float32"); cam[60:120, 60:120] = 1.0
     mask = np.zeros((224, 224), "uint8"); mask[40:140, 40:140] = 1
     assert hot_in_lesion(cam, mask) == 1.0

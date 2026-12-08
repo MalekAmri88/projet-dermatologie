@@ -93,8 +93,8 @@ Le format ne change plus sans accord de M3 et M4.
 | `python tools/bench_inference.py --images <dossier> --n 50` | temps d'inférence sur CPU (objectif ≤ 3 s) |
 | `python tools/check_exif.py --images <dossier> --n 50` | EXIF supprimé, temps ≤ 3 s |
 | `python tools/gradcam_gallery.py --images <dossier> --n 20` | galerie photo / heatmap |
-| `python tools/eval_gradcam.py --images <dossier> --masks <masques ISIC>` | part de la zone chaude dans la lésion (objectif ≥ 90 %) |
-| `python tools/gradcam_examples.py --images <dossier> --masks <masques>` | photo / Grad-CAM / masque pour le rapport |
+| `python tools/eval_gradcam.py --eval-dir gradcam_eval` | `hot_in_lesion` : part de la zone chaude dans la lésion (objectif ≥ 90 %), avec le jeu et la fonction de M1 (`tools/gradcam_eval.py`) |
+| `python tools/gradcam_examples.py --eval-dir gradcam_eval --n 3` | photo / Grad-CAM / masque pour le rapport |
 | `python tools/calibrate_quality.py --images <dossier>` | seuils d'avertissement flou / JPEG |
 
 Tests : `pytest tests`.

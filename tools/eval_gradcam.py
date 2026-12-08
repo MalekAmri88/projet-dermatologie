@@ -13,7 +13,7 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from evaluation.gradcam_eval import hot_in_lesion, load_pair  # noqa: E402
+from tools.gradcam_eval import hot_in_lesion, load_pair  # noqa: E402
 
 hot_in_mask = hot_in_lesion  # ancien nom, conservé pour les tests
 

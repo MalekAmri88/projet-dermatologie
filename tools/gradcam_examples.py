@@ -15,7 +15,7 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
-from evaluation.gradcam_eval import hot_in_lesion, load_pair  # noqa: E402
+from tools.gradcam_eval import hot_in_lesion, load_pair  # noqa: E402
 
 
 def main():
