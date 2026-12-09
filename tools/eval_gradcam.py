@@ -44,6 +44,16 @@ def main():
     v = np.array(list(scores.values()))
     summary = {"n": len(v), "hot_in_lesion_moyen": float(v.mean()), "mediane": float(np.median(v)),
                "part_images_ge_90": float((v >= 0.9).mean())}
+    
+    csv = Path(a.eval_dir) / "gradcam_eval.csv"
+    if csv.exists():
+        import pandas as pd
+        meta = pd.read_csv(csv).set_index("image_id").loc[list(scores)]
+        df = pd.DataFrame({"dx": meta["dx"], "aire": meta["aire_lesion_pct"], "hot": list(scores.values())})
+        g = df.groupby("dx").agg(hot=("hot", "mean"), aire=("aire", "mean"), n=("hot", "size"))
+        summary["par_classe"] = {k: {"hot_in_lesion": round(r.hot, 3), "aire_pct": round(r.aire, 1), "n": int(r.n)} for k, r in g.iterrows()}
+        print(g.assign(hot=(g.hot * 100).round(1)).to_string())
+        
     Path(a.out).write_text(json.dumps({"summary": summary, "scores": scores}, indent=1))
     print(f"hot_in_lesion moyen = {summary['hot_in_lesion_moyen'] * 100:.1f} % sur {summary['n']} images "
           f"(médiane {summary['mediane'] * 100:.1f} %, {summary['part_images_ge_90'] * 100:.0f} % des images >= 90 %)")
