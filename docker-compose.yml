@@ -1,18 +1,24 @@
 services:
   api:
-    build:
-      context: .
-      dockerfile: Dockerfile.api
+    build: ./api
     ports:
       - "8000:8000"
+    volumes:
+      # Les poids du modèle restent hors de l'image et hors de GitHub
+      - ./models:/app/models:ro
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+      start_period: 60s
 
   interface:
-    build:
-      context: .
-      dockerfile: Dockerfile
+    build: .
     ports:
       - "8501:8501"
     environment:
       - API_URL=http://api:8000
     depends_on:
-      - api
+      api:
+        condition: service_healthy

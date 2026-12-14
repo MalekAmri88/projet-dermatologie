@@ -1,0 +1,7 @@
+models/
+api/
+ancien/
+m2_fichiers/
+__pycache__/
+.venv/
+*.pth
